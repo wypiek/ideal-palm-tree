@@ -917,4 +917,5 @@ const members = [
   "Ria's Balloon Club",
   "Holly's Flying Saucer Page",
   "Eva's Sailboat",
+  "Val's Windmill",
 ];
