@@ -120,4 +120,5 @@ const members = [
   "Ash's Windmill",
   "Dan's Pine Forest",
   "Kai's Desert Hideout",
+  "Tess's Island",
 ];
