@@ -178,4 +178,5 @@ const members = [
   "Val's Flying Saucer Page",
   "Maddy's Sailboat",
   "Ed's Windmill",
+  "Mina's Pine Forest",
 ];
