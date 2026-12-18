@@ -881,4 +881,5 @@ const members = [
   "Sasha's Pine Forest",
   "Bee's Desert Hideout",
   "Dee's Island",
+  "Pat's Mountain Hut",
 ];
