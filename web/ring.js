@@ -230,4 +230,5 @@ const members = [
   "Maya's Windmill",
   "Taylor's Pine Forest",
   "Jack's Desert Hideout",
+  "Sky's Island",
 ];
