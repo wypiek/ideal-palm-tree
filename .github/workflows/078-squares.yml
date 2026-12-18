@@ -1,0 +1,28 @@
+name: "Table check 078 · squares"
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Check squares for ten tables
+        shell: python
+        run: |
+          from pathlib import Path
+
+          for k in [51, 93, 319, 466, 543, 570, 602, 832, 838, 976]:
+              path = Path(f"tables/{(k - 1) // 50:02}/{k:04}.csv")
+              header, *data = path.read_text().splitlines()
+              rows = list(map(int, data))
+              print(f"Checking {path}")
+              assert header == "residue" and len(rows) == 1009
+              assert sum(v*v for v in rows) == 1008 * 1009 * 2017 // 6

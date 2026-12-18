@@ -1,0 +1,28 @@
+name: "Table check 051 · step"
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Check step for ten tables
+        shell: python
+        run: |
+          from pathlib import Path
+
+          for k in [20, 36, 416, 651, 715, 739, 753, 770, 808, 817]:
+              path = Path(f"tables/{(k - 1) // 50:02}/{k:04}.csv")
+              header, *data = path.read_text().splitlines()
+              rows = list(map(int, data))
+              print(f"Checking {path}")
+              assert header == "residue" and len(rows) == 1009
+              assert all((b - a) % 1009 == k for a, b in zip(rows, rows[1:]))
