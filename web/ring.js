@@ -352,4 +352,5 @@ const members = [
   "Lena's Desert Hideout",
   "Harry's Island",
   "Cam's Mountain Hut",
+  "Ravi's Lighthouse",
 ];
