@@ -999,3 +999,74 @@ const members = [
   "Jan's Sailboat",
   "Leo's Windmill",
 ];
+const byId = id => document.getElementById(id);
+const number = Number(document.body.id.slice(1));
+const root = number === 1 ? "./" : "../";
+function url(n) {
+  return root + (n === 1 ? "index.html" :
+    String(Math.floor((n-1)/50)).padStart(2,"0") + "/" + String(n).padStart(3,"0") + ".html");
+}
+const other = () => url(1 + ((number + Math.floor(Math.random() * (members.length - 1))) % members.length));
+byId("random").href = other();
+byId("random").addEventListener("click", e => { e.currentTarget.href = other(); });
+function listMembers() {
+  const match = byId("search").value.trim().toLowerCase();
+  const results = byId("matches");
+  results.textContent = "";
+  members.forEach((name, i) => {
+    if (!(name.toLowerCase().includes(match) || String(i+1) === match)) return;
+    const li = document.createElement("li");
+    const a = document.createElement("a");
+    a.href = url(i+1);
+    a.textContent = name;
+    li.append(a);
+    results.append(li);
+  });
+  byId("total").textContent = results.children.length + " found";
+}
+byId("list").onclick = e => {
+  e.preventDefault();
+  const panel = byId("directory");
+  panel.hidden = !panel.hidden;
+  byId("list").setAttribute("aria-expanded", String(!panel.hidden));
+  if (!panel.hidden) {
+    listMembers();
+    byId("search").focus();
+  }
+};
+byId("search").oninput = listMembers;
+const key = "palm-ring-2004-" + number;
+let notes = [];
+function showNote(note) {
+  const p = document.createElement("p");
+  const who = document.createElement("b");
+  who.textContent = note.name;
+  p.append(who, " wrote: “" + note.text + "”");
+  byId("notes").prepend(p);
+}
+try {
+  const views = 1 + Number(localStorage.getItem(key + "-views") || 0);
+  localStorage.setItem(key + "-views", views);
+  byId("count").textContent = String(views).padStart(6,"0");
+  notes = JSON.parse(localStorage.getItem(key) || "[]");
+  notes.forEach(showNote);
+} catch {
+  byId("notice").textContent = "Storage unavailable. Entries last until you leave this page.";
+}
+byId("sign").onsubmit = e => {
+  e.preventDefault();
+  const note = {name: byId("name").value.trim(), text: byId("message").value.trim()};
+  if (!note.name || !note.text) {
+    byId("notice").textContent = "Please enter your name and message.";
+    return;
+  }
+  notes.push(note);
+  showNote(note);
+  try {
+    localStorage.setItem(key, JSON.stringify(notes));
+    byId("notice").textContent = "Thanks for signing! Your message is saved in this browser only.";
+  } catch {
+    byId("notice").textContent = "Thanks! Your message will disappear when you leave this page.";
+  }
+  byId("sign").reset();
+};
