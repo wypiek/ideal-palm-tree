@@ -549,4 +549,5 @@ const members = [
   "Eli's Sailboat",
   "Ben's Windmill",
   "Ken's Pine Forest",
+  "June's Desert Hideout",
 ];
