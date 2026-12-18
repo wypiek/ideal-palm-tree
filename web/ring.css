@@ -1,0 +1,50 @@
+body { max-width: 700px; margin: 20px auto; padding: 0 12px; color: #14142a; background: #fff; }
+a:link { color: #0000cc }
+a:visited { color: #660099 }
+a:hover { color: #b00 }
+h1, h2, .brand { color: #000066 }
+h1 { text-align: center; margin: .7em 0; }
+h2 { font-size: 1.2em; margin: 0 0 .45em; }
+p { margin: 0 0 .85em; }
+nav, footer, .booktitle { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .5em; }
+nav, footer, small, form, #directory { font: 13px Arial, sans-serif; }
+.brand { font: bold 18px "Times New Roman", serif; }
+.brand img { vertical-align: middle; margin-right: 5px }
+hr { margin: 12px 0; }
+.intro { display: flex; gap: 20px; align-items: center; margin: 0 0 24px; }
+figure { margin: 0; width: 384px; flex: none; max-width: 100%; text-align: center; }
+figcaption { margin-top: 6px; font-size: 14px; font-style: italic; }
+.art { display:grid; grid-template-columns: repeat(48,1fr); aspect-ratio: 2; outline: 1px solid #111; }
+.a { background:var(--sky) }
+.b { background:var(--horizon) }
+.c { background:var(--far) }
+.d { background:var(--near) }
+.e { background:var(--water) }
+.f { background:var(--glint) }
+.g { background:var(--sun) }
+.h { background:var(--cloud) }
+.i { background:#15132f }
+.j { background:#315436 }
+.k { background:#ffcd70 }
+.l { background:#7b983f }
+.m { background:#c44c30 }
+.n { background:#fffae8 }
+.booktitle { background: #e2e8fb; padding: 4px 7px; }
+.booktitle h2 { margin:0; font-size: 17px; }
+#notes { padding: 0 7px; overflow-wrap: anywhere; }
+#notes p { margin: 12px 0; }
+form { display:flex; flex-wrap:wrap; gap: 6px; align-items: center; padding: 4px 7px; }
+#message { flex: 1; min-width: 130px; }
+#notice { display:block; margin: 4px 7px 17px; color:#555; font-size: 12px; }
+#directory { padding: 8px; background:#f4f4f4; }
+#matches { max-height: 210px; overflow:auto; line-height:1.75; columns:2; margin-bottom:0; }
+#count { background:black; color:#79ff88; font:bold 14px monospace; letter-spacing:2px; padding:2px 3px 2px 5px; }
+@media (max-width:680px) {
+  .intro { flex-direction:column; }
+  nav,footer { justify-content:center; }
+  #matches { columns:1; }
+  h1 { font-size: 1.7em; }
+  form { display:grid; grid-template-columns: auto 1fr; }
+  form input { min-width:0; }
+  button { grid-column:2; justify-self:start; }
+}
