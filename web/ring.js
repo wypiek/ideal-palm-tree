@@ -72,4 +72,5 @@ const members = [
   "Sky's Desert Hideout",
   "Kit's Island",
   "Kelly's Mountain Hut",
+  "Joe's Lighthouse",
 ];
