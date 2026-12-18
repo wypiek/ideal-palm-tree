@@ -318,4 +318,5 @@ const members = [
   "Kimmy's Flying Saucer Page",
   "Lin's Sailboat",
   "Kay's Windmill",
+  "Harry's Pine Forest",
 ];
