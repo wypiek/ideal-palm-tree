@@ -1,4 +1,5 @@
 "use strict";
 const members = [
   "Sam's Island",
+  "Maya's Mountain Hut",
 ];
