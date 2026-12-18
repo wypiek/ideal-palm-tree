@@ -804,4 +804,5 @@ const members = [
   "Frankie's Mountain Hut",
   "Max's Lighthouse",
   "Lou's Rooftop",
+  "Eli's Balloon Club",
 ];
