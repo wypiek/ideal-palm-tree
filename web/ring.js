@@ -353,4 +353,5 @@ const members = [
   "Harry's Island",
   "Cam's Mountain Hut",
   "Ravi's Lighthouse",
+  "Pete's Rooftop",
 ];
