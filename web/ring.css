@@ -49,3 +49,4 @@ form { display:flex; flex-wrap:wrap; gap: 6px; align-items: center; padding: 4px
   button { grid-column:2; justify-self:start; }
 }
 #s1 { --sky:#7f77c0; --horizon:#ffb87f; --far:#b05d7e; --near:#66406f; --water:#445e9d; --glint:#f79163; --sun:#fff194; --cloud:#fbd0ac; }
+#s2 { --sky:#243e66; --horizon:#faa568; --far:#8a5c83; --near:#4b4161; --water:#334975; --glint:#e2846d; --sun:#fef9b1; --cloud:#f4b478; }
