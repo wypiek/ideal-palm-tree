@@ -444,4 +444,5 @@ const members = [
   "Jean's Mountain Hut",
   "Jacky's Lighthouse",
   "Paul's Rooftop",
+  "Kimmy's Balloon Club",
 ];
