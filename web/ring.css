@@ -48,3 +48,4 @@ form { display:flex; flex-wrap:wrap; gap: 6px; align-items: center; padding: 4px
   form input { min-width:0; }
   button { grid-column:2; justify-self:start; }
 }
+#s1 { --sky:#7f77c0; --horizon:#ffb87f; --far:#b05d7e; --near:#66406f; --water:#445e9d; --glint:#f79163; --sun:#fff194; --cloud:#fbd0ac; }
