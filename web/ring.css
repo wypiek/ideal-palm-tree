@@ -896,3 +896,4 @@ form { display:flex; flex-wrap:wrap; gap: 6px; align-items: center; padding: 4px
 #s846 { --sky:#3d2654; --horizon:#fe727b; --far:#b94c6b; --near:#793356; --water:#5f3167; --glint:#f9827d; --sun:#ffc77d; --cloud:#ff9b84; }
 #s847 { --sky:#6469a4; --horizon:#f8bce4; --far:#a68ec6; --near:#6b5791; --water:#634296; --glint:#e6a6dd; --sun:#fffcd4; --cloud:#f7edf9; }
 #s848 { --sky:#4d9ebf; --horizon:#f7dfae; --far:#a3aca0; --near:#3c8f76; --water:#2f7792; --glint:#89e2cb; --sun:#faf1b0; --cloud:#fff6e1; }
+#s849 { --sky:#0b2b50; --horizon:#68bbbd; --far:#498e9e; --near:#275981; --water:#0b364e; --glint:#41b9ca; --sun:#e1fff4; --cloud:#76c4c2; }
